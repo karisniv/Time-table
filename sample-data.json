@@ -1,0 +1,591 @@
+{
+  "departments": [
+    {
+      "name": "Computer Science Engineering",
+      "code": "CSE"
+    },
+    {
+      "name": "Electronics and Communication Engineering",
+      "code": "ECE"
+    },
+    {
+      "name": "Mechanical Engineering",
+      "code": "MECH"
+    },
+    {
+      "name": "Civil Engineering",
+      "code": "CIVIL"
+    }
+  ],
+  "sections": [
+    {
+      "department": "CSE",
+      "year": 1,
+      "section": "A",
+      "strength": 60
+    },
+    {
+      "department": "CSE",
+      "year": 1,
+      "section": "B",
+      "strength": 60
+    },
+    {
+      "department": "CSE",
+      "year": 2,
+      "section": "A",
+      "strength": 55
+    },
+    {
+      "department": "CSE",
+      "year": 2,
+      "section": "B",
+      "strength": 55
+    },
+    {
+      "department": "ECE",
+      "year": 1,
+      "section": "A",
+      "strength": 50
+    },
+    {
+      "department": "ECE",
+      "year": 1,
+      "section": "B",
+      "strength": 50
+    },
+    {
+      "department": "MECH",
+      "year": 1,
+      "section": "A",
+      "strength": 45
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Rajesh Kumar",
+      "employeeId": "FAC001",
+      "email": "rajesh.kumar@college.edu",
+      "phone": "+91-9876543210",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Dr. Priya Sharma",
+      "employeeId": "FAC002",
+      "email": "priya.sharma@college.edu",
+      "phone": "+91-9876543211",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Prof. Amit Singh",
+      "employeeId": "FAC003",
+      "email": "amit.singh@college.edu",
+      "phone": "+91-9876543212",
+      "allowedDays": [1, 2, 3, 4, 5],
+      "freeDays": [6]
+    },
+    {
+      "name": "Dr. Sunita Reddy",
+      "employeeId": "FAC004",
+      "email": "sunita.reddy@college.edu",
+      "phone": "+91-9876543213",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Prof. Vijay Kumar",
+      "employeeId": "FAC005",
+      "email": "vijay.kumar@college.edu",
+      "phone": "+91-9876543214",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Dr. Meera Iyer",
+      "employeeId": "FAC006",
+      "email": "meera.iyer@college.edu",
+      "phone": "+91-9876543215",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Prof. Arjun Patel",
+      "employeeId": "FAC007",
+      "email": "arjun.patel@college.edu",
+      "phone": "+91-9876543216",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Dr. Kavita Nair",
+      "employeeId": "FAC008",
+      "email": "kavita.nair@college.edu",
+      "phone": "+91-9876543217",
+      "allowedDays": [1, 2, 3, 4, 5],
+      "freeDays": [6]
+    },
+    {
+      "name": "Prof. Ravi Shankar",
+      "employeeId": "FAC009",
+      "email": "ravi.shankar@college.edu",
+      "phone": "+91-9876543218",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Dr. Anjali Desai",
+      "employeeId": "FAC010",
+      "email": "anjali.desai@college.edu",
+      "phone": "+91-9876543219",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Prof. Suresh Babu",
+      "employeeId": "FAC011",
+      "email": "suresh.babu@college.edu",
+      "phone": "+91-9876543220",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Dr. Lakshmi Menon",
+      "employeeId": "FAC012",
+      "email": "lakshmi.menon@college.edu",
+      "phone": "+91-9876543221",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Prof. Deepak Joshi",
+      "employeeId": "FAC013",
+      "email": "deepak.joshi@college.edu",
+      "phone": "+91-9876543222",
+      "allowedDays": [1, 2, 3, 4, 5],
+      "freeDays": [6]
+    },
+    {
+      "name": "Dr. Pooja Gupta",
+      "employeeId": "FAC014",
+      "email": "pooja.gupta@college.edu",
+      "phone": "+91-9876543223",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Prof. Karthik Rao",
+      "employeeId": "FAC015",
+      "email": "karthik.rao@college.edu",
+      "phone": "+91-9876543224",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": []
+    },
+    {
+      "name": "Mr. Ramesh PT",
+      "employeeId": "FAC016",
+      "email": "ramesh.pt@college.edu",
+      "phone": "+91-9876543225",
+      "allowedDays": [1, 2, 3, 4, 5, 6],
+      "freeDays": [],
+      "note": "Physical Education Instructor"
+    }
+  ],
+  "labs": [
+    {
+      "name": "Programming Lab 1",
+      "code": "PL1",
+      "department": "CSE",
+      "capacity": 30
+    },
+    {
+      "name": "Programming Lab 2",
+      "code": "PL2",
+      "department": "CSE",
+      "capacity": 30
+    },
+    {
+      "name": "Data Structures Lab",
+      "code": "DSL",
+      "department": "CSE",
+      "capacity": 30
+    },
+    {
+      "name": "Electronics Lab 1",
+      "code": "EL1",
+      "department": "ECE",
+      "capacity": 25
+    },
+    {
+      "name": "Electronics Lab 2",
+      "code": "EL2",
+      "department": "ECE",
+      "capacity": 25
+    },
+    {
+      "name": "Communication Lab",
+      "code": "COMM_LAB",
+      "department": "ECE",
+      "capacity": 25
+    },
+    {
+      "name": "Workshop Lab",
+      "code": "WS_LAB",
+      "department": "MECH",
+      "capacity": 30
+    }
+  ],
+  "subjects": {
+    "CSE_Year1": [
+      {
+        "name": "Programming in C",
+        "code": "CS101",
+        "department": "CSE",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC001"]
+      },
+      {
+        "name": "C Programming Lab",
+        "code": "CS101L",
+        "department": "CSE",
+        "year": 1,
+        "subjectType": "Lab",
+        "weeklyHours": 3,
+        "requiresContinuousPeriod": true,
+        "continuousHours": 3,
+        "isProfessionalElective": false,
+        "labFacultyCount": 2,
+        "faculty": ["FAC001", "FAC002"]
+      },
+      {
+        "name": "Engineering Mathematics - I",
+        "code": "MA101",
+        "department": "CSE",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 5,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC003"]
+      },
+      {
+        "name": "Digital Logic Design",
+        "code": "CS102",
+        "department": "CSE",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": true,
+        "continuousHours": 2,
+        "isProfessionalElective": false,
+        "faculty": ["FAC004"]
+      },
+      {
+        "name": "Engineering Physics",
+        "code": "PH101",
+        "department": "CSE",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC005"]
+      },
+      {
+        "name": "English Communication",
+        "code": "EN101",
+        "department": "CSE",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 3,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC006"]
+      },
+      {
+        "name": "Games & Sports",
+        "code": "GAMES101",
+        "department": "CSE",
+        "year": 1,
+        "subjectType": "Games",
+        "weeklyHours": 1,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC016"]
+      }
+    ],
+    "CSE_Year2": [
+      {
+        "name": "Data Structures",
+        "code": "CS201",
+        "department": "CSE",
+        "year": 2,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC007"]
+      },
+      {
+        "name": "Data Structures Lab",
+        "code": "CS201L",
+        "department": "CSE",
+        "year": 2,
+        "subjectType": "Lab",
+        "weeklyHours": 3,
+        "requiresContinuousPeriod": true,
+        "continuousHours": 3,
+        "isProfessionalElective": false,
+        "labFacultyCount": 2,
+        "faculty": ["FAC007", "FAC008"]
+      },
+      {
+        "name": "Database Management Systems",
+        "code": "CS202",
+        "department": "CSE",
+        "year": 2,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC009"]
+      },
+      {
+        "name": "Object Oriented Programming",
+        "code": "CS203",
+        "department": "CSE",
+        "year": 2,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC010"]
+      },
+      {
+        "name": "Discrete Mathematics",
+        "code": "MA201",
+        "department": "CSE",
+        "year": 2,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC011"]
+      },
+      {
+        "name": "Web Technologies (Elective)",
+        "code": "CS204A",
+        "department": "CSE",
+        "year": 2,
+        "subjectType": "Theory",
+        "weeklyHours": 3,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": true,
+        "faculty": ["FAC012"]
+      },
+      {
+        "name": "Mobile App Development (Elective)",
+        "code": "CS204B",
+        "department": "CSE",
+        "year": 2,
+        "subjectType": "Theory",
+        "weeklyHours": 3,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": true,
+        "faculty": ["FAC013"]
+      },
+      {
+        "name": "Games & Sports",
+        "code": "GAMES201",
+        "department": "CSE",
+        "year": 2,
+        "subjectType": "Games",
+        "weeklyHours": 1,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC016"]
+      }
+    ],
+    "ECE_Year1": [
+      {
+        "name": "Basic Electronics",
+        "code": "EC101",
+        "department": "ECE",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC014"]
+      },
+      {
+        "name": "Electronics Lab",
+        "code": "EC101L",
+        "department": "ECE",
+        "year": 1,
+        "subjectType": "Lab",
+        "weeklyHours": 3,
+        "requiresContinuousPeriod": true,
+        "continuousHours": 3,
+        "isProfessionalElective": false,
+        "labFacultyCount": 2,
+        "faculty": ["FAC014", "FAC015"]
+      },
+      {
+        "name": "Engineering Mathematics - I",
+        "code": "MA101",
+        "department": "ECE",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 5,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC003"]
+      },
+      {
+        "name": "Circuit Theory",
+        "code": "EC102",
+        "department": "ECE",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC015"]
+      },
+      {
+        "name": "Engineering Physics",
+        "code": "PH101",
+        "department": "ECE",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC005"]
+      },
+      {
+        "name": "English Communication",
+        "code": "EN101",
+        "department": "ECE",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 3,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC006"]
+      },
+      {
+        "name": "Games & Sports",
+        "code": "GAMES101",
+        "department": "ECE",
+        "year": 1,
+        "subjectType": "Games",
+        "weeklyHours": 1,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC016"]
+      }
+    ],
+    "MECH_Year1": [
+      {
+        "name": "Engineering Graphics",
+        "code": "ME101",
+        "department": "MECH",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC002"]
+      },
+      {
+        "name": "Workshop Practice",
+        "code": "ME101L",
+        "department": "MECH",
+        "year": 1,
+        "subjectType": "Lab",
+        "weeklyHours": 3,
+        "requiresContinuousPeriod": true,
+        "continuousHours": 3,
+        "isProfessionalElective": false,
+        "labFacultyCount": 2,
+        "faculty": ["FAC002", "FAC004"]
+      },
+      {
+        "name": "Engineering Mathematics - I",
+        "code": "MA101",
+        "department": "MECH",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 5,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC003"]
+      },
+      {
+        "name": "Engineering Mechanics",
+        "code": "ME102",
+        "department": "MECH",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC004"]
+      },
+      {
+        "name": "Engineering Physics",
+        "code": "PH101",
+        "department": "MECH",
+        "year": 1,
+        "subjectType": "Theory",
+        "weeklyHours": 4,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC005"]
+      },
+      {
+        "name": "Games & Sports",
+        "code": "GAMES101",
+        "department": "MECH",
+        "year": 1,
+        "subjectType": "Games",
+        "weeklyHours": 1,
+        "requiresContinuousPeriod": false,
+        "isProfessionalElective": false,
+        "faculty": ["FAC016"]
+      }
+    ]
+  },
+  "notes": {
+    "usage": "This sample data covers multiple departments, years, and includes various subject types (Theory, Lab, Games) with different constraints.",
+    "features_demonstrated": [
+      "Multiple departments (CSE, ECE, MECH, CIVIL)",
+      "Multiple sections per year",
+      "Faculty with different availability constraints",
+      "Theory subjects with and without continuous period requirements",
+      "Lab subjects requiring 2-3 faculty members",
+      "Professional electives (combined classes)",
+      "Games periods (must be in last period)",
+      "Labs scheduled in first/second half of day",
+      "Faculty teaching multiple subjects and departments"
+    ],
+    "timetable_constraints": [
+      "6 days per week",
+      "7 periods per day",
+      "Total 42 periods per week",
+      "No faculty conflicts",
+      "No lab conflicts",
+      "One lab per section per day maximum",
+      "No theory repetition on same day",
+      "Professional electives at same time across sections",
+      "Games only in period 7"
+    ]
+  }
+}
