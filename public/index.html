@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Timetable Generation System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🎓 College Timetable Generation System</h1>
+        <p>Automated Scheduling with Constraint Satisfaction</p>
+      </header>
+
+      <!-- Navigation Tabs -->
+      <div class="tabs">
+        <button class="tab-button active" onclick="showTab('dashboard', event)">
+  Dashboard
+</button>
+<button class="tab-button" onclick="showTab('departments', event)">
+  Departments
+</button>
+<button class="tab-button" onclick="showTab('sections', event)">
+  Sections
+</button>
+<button class="tab-button" onclick="showTab('faculty', event)">
+  Faculty
+</button>
+<button class="tab-button" onclick="showTab('subjects', event)">
+  Subjects
+</button>
+<button class="tab-button" onclick="showTab('labs', event)">
+  Labs
+</button>
+<button class="tab-button" onclick="showTab('timetable', event)">
+  Timetable
+</button>
+
+      </div>
+
+      <!-- Dashboard Tab -->
+      <div id="dashboard" class="tab-content active">
+        <div class="dashboard-grid">
+          <div class="card">
+            <h3>Quick Actions</h3>
+            <button class="btn btn-primary" onclick="initSampleData()">
+              Initialize Sample Data
+            </button>
+            <button class="btn btn-success" onclick="showGenerateModal()">
+              Generate Timetable
+            </button>
+            <button class="btn btn-info" onclick="loadAllData()">
+              Refresh All Data
+            </button>
+          </div>
+
+          <div class="card">
+            <h3>System Statistics</h3>
+            <div class="stats">
+              <div class="stat-item">
+                <span class="stat-label">Departments:</span>
+                <span class="stat-value" id="stat-departments">0</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Sections:</span>
+                <span class="stat-value" id="stat-sections">0</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Faculty:</span>
+                <span class="stat-value" id="stat-faculty">0</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Subjects:</span>
+                <span class="stat-value" id="stat-subjects">0</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Labs:</span>
+                <span class="stat-value" id="stat-labs">0</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Recent Timetables</h3>
+            <div id="recent-timetables">
+              <p class="text-muted">No timetables generated yet.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Departments Tab -->
+      <div id="departments" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Department Management</h2>
+            <button class="btn btn-primary" onclick="showDepartmentForm()">
+              Add Department
+            </button>
+          </div>
+          <div id="departments-list" class="data-table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Code</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="departments-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sections Tab -->
+      <div id="sections" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Section Management</h2>
+            <button class="btn btn-primary" onclick="showSectionForm()">
+              Add Section
+            </button>
+          </div>
+          <div id="sections-list" class="data-table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Department</th>
+                  <th>Year</th>
+                  <th>Section</th>
+                  <th>Strength</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="sections-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Faculty Tab -->
+      <div id="faculty" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Faculty Management</h2>
+            <button class="btn btn-primary" onclick="showFacultyForm()">
+              Add Faculty
+            </button>
+          </div>
+          <div id="faculty-list" class="data-table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Employee ID</th>
+                  <th>Email</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="faculty-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subjects Tab -->
+      <div id="subjects" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Subject Management</h2>
+            <button class="btn btn-primary" onclick="showSubjectForm()">
+              Add Subject
+            </button>
+          </div>
+          <div id="subjects-list" class="data-table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Code</th>
+                  <th>Department</th>
+                  <th>Year</th>
+                  <th>Type</th>
+                  <th>Lab</th>
+                  <th>Weekly Hours</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="subjects-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Labs Tab -->
+      <div id="labs" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <h2>Lab Management</h2>
+            <button class="btn btn-primary" onclick="showLabForm()">
+              Add Lab
+            </button>
+          </div>
+          <div id="labs-list" class="data-table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Code</th>
+                  <th>Department</th>
+                  <th>Capacity</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="labs-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timetable Tab -->
+      <div id="timetable" class="tab-content">
+        <div class="card">
+          <div class="card-header">
+            <h2>View Timetable</h2>
+            <div class="timetable-controls">
+              <select id="view-type" onchange="updateTimetableView()">
+                <option value="section">Section-wise</option>
+                <option value="faculty">Faculty-wise</option>
+              </select>
+              <select id="entity-select" onchange="loadTimetable()">
+                <option value="">Select...</option>
+              </select>
+              <button class="btn btn-info" onclick="printTimetable()">
+                Print
+              </button>
+            </div>
+          </div>
+          <div id="timetable-view" class="timetable-container"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Container -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loading" class="loading-overlay" style="display: none">
+      <div class="spinner"></div>
+      <p>Processing...</p>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

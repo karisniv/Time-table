@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "698309b66be752af56bb437c"
+  },
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "section": "4A",
+  "strength": 60,
+  "createdAt": {
+    "$date": "2026-02-04T08:56:22.341Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698427209da3fdf83a8ce068"
+  },
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "section": "4B",
+  "strength": 60,
+  "createdAt": {
+    "$date": "2026-02-05T05:14:08.968Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698991aba772c3851ab53759"
+  },
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "section": "6B",
+  "strength": 60,
+  "createdAt": {
+    "$date": "2026-02-09T07:50:03.781Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698991bda772c3851ab5375e"
+  },
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "section": "6A",
+  "strength": 60,
+  "createdAt": {
+    "$date": "2026-02-09T07:50:21.635Z"
+  },
+  "__v": 0
+}]

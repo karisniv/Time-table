@@ -1,0 +1,1238 @@
+[{
+  "_id": {
+    "$oid": "69830a936be752af56bb4392"
+  },
+  "name": "RP",
+  "employeeId": "RP",
+  "email": "RP@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": true,
+  "fixedSchedule": [
+    {
+      "day": 1,
+      "periods": [
+        6
+      ],
+      "_id": {
+        "$oid": "698427d89da3fdf83a8ce0a1"
+      }
+    },
+    {
+      "day": 2,
+      "periods": [
+        7
+      ],
+      "_id": {
+        "$oid": "698427d89da3fdf83a8ce0a2"
+      }
+    },
+    {
+      "day": 3,
+      "periods": [
+        4
+      ],
+      "_id": {
+        "$oid": "698427d89da3fdf83a8ce0a3"
+      }
+    },
+    {
+      "day": 6,
+      "periods": [
+        3
+      ],
+      "_id": {
+        "$oid": "698427d89da3fdf83a8ce0a4"
+      }
+    }
+  ],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:00:03.354Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830aba6be752af56bb43ab"
+  },
+  "name": "KB",
+  "employeeId": "KB",
+  "email": "KB@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:00:42.877Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830ac86be752af56bb43b2"
+  },
+  "name": "ES",
+  "employeeId": "ES",
+  "email": "ES@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:00:56.736Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830ad56be752af56bb43b9"
+  },
+  "name": "DS",
+  "employeeId": "DS",
+  "email": "DS@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:01:09.936Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830ae46be752af56bb43c0"
+  },
+  "name": "PPR",
+  "employeeId": "PPR",
+  "email": "PPR@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:01:24.090Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    },
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830af66be752af56bb43c7"
+  },
+  "name": "RM",
+  "employeeId": "RM",
+  "email": "RM@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:01:42.898Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    },
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830b026be752af56bb43ce"
+  },
+  "name": "RS",
+  "employeeId": "RS",
+  "email": "RS@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:01:54.176Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    },
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830b256be752af56bb43d5"
+  },
+  "name": "RMW",
+  "employeeId": "RMW",
+  "email": "RMW@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:02:29.865Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830b366be752af56bb43dc"
+  },
+  "name": "VL",
+  "employeeId": "VL",
+  "email": "VL@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:02:46.217Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    },
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830b426be752af56bb43e3"
+  },
+  "name": "MR",
+  "employeeId": "MR",
+  "email": "MR@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:02:58.267Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    },
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830b546be752af56bb43ea"
+  },
+  "name": "KG",
+  "employeeId": "KG",
+  "email": "KG@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:03:16.480Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    },
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830b606be752af56bb43f1"
+  },
+  "name": "TN",
+  "employeeId": "TN",
+  "email": "TN@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:03:28.316Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    },
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830b9e6be752af56bb43f8"
+  },
+  "name": "ENG",
+  "employeeId": "ENG",
+  "email": "ENG@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": true,
+  "fixedSchedule": [
+    {
+      "day": 6,
+      "periods": [
+        5,
+        6
+      ],
+      "_id": {
+        "$oid": "6983775745732895badd489a"
+      }
+    }
+  ],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:04:30.994Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830bd66be752af56bb4401"
+  },
+  "name": "BK",
+  "employeeId": "BK",
+  "email": "BK@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": true,
+  "fixedSchedule": [
+    {
+      "day": 1,
+      "periods": [
+        4
+      ],
+      "_id": {
+        "$oid": "6983772e45732895badd4882"
+      }
+    }
+  ],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:05:26.785Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    },
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830beb6be752af56bb440b"
+  },
+  "name": "SR",
+  "employeeId": "SR",
+  "email": "SR@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": true,
+  "fixedSchedule": [
+    {
+      "day": 5,
+      "periods": [
+        6
+      ],
+      "_id": {
+        "$oid": "6983785f45732895badd490a"
+      }
+    }
+  ],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:05:47.371Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830c016be752af56bb4416"
+  },
+  "name": "VG",
+  "employeeId": "VG",
+  "email": "VG@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:06:09.686Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69830c176be752af56bb4420"
+  },
+  "name": "SM",
+  "employeeId": "SM",
+  "email": "SM@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:06:31.245Z"
+  },
+  "__v": 0,
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    },
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "698378fe45732895badd4938"
+  },
+  "name": "KR",
+  "employeeId": "KR",
+  "email": "KR@GMAIL.COM",
+  "phone": "",
+  "sections": [
+    {
+      "$oid": "698309b66be752af56bb437c"
+    }
+  ],
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": true,
+  "fixedSchedule": [
+    {
+      "day": 1,
+      "periods": [
+        5
+      ],
+      "_id": {
+        "$oid": "69837ff745732895badd544b"
+      }
+    },
+    {
+      "day": 3,
+      "periods": [
+        1
+      ],
+      "_id": {
+        "$oid": "69837ff745732895badd544c"
+      }
+    },
+    {
+      "day": 4,
+      "periods": [
+        7
+      ],
+      "_id": {
+        "$oid": "69837ff745732895badd544d"
+      }
+    },
+    {
+      "day": 6,
+      "periods": [
+        6
+      ],
+      "_id": {
+        "$oid": "69837ff745732895badd544e"
+      }
+    }
+  ],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T16:51:10.493Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6983794b45732895badd494b"
+  },
+  "name": "VV",
+  "employeeId": "VV",
+  "email": "VV@GMAIL.COM",
+  "phone": "",
+  "sections": [
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ],
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": true,
+  "fixedSchedule": [
+    {
+      "day": 1,
+      "periods": [
+        1,
+        2
+      ],
+      "_id": {
+        "$oid": "6983794b45732895badd494c"
+      }
+    }
+  ],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T16:52:27.254Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6983796a45732895badd495c"
+  },
+  "name": "CS",
+  "employeeId": "CS",
+  "email": "CS@GMAIL.COM",
+  "phone": "",
+  "sections": [
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ],
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T16:52:58.237Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6983799245732895badd496c"
+  },
+  "name": "CK",
+  "employeeId": "CK",
+  "email": "CK@GMAIL.COM",
+  "phone": "",
+  "sections": [
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ],
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": true,
+  "fixedSchedule": [
+    {
+      "day": 5,
+      "periods": [
+        3
+      ],
+      "_id": {
+        "$oid": "6983799245732895badd496d"
+      }
+    }
+  ],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T16:53:38.316Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698379ac45732895badd497e"
+  },
+  "name": "TK",
+  "employeeId": "TK",
+  "email": "TK@GMAIL.COM",
+  "phone": "",
+  "sections": [
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ],
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T16:54:04.010Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698379c145732895badd498f"
+  },
+  "name": "AL",
+  "employeeId": "AL",
+  "email": "AL@GMAIL.COM",
+  "phone": "",
+  "sections": [
+    {
+      "$oid": "698309d36be752af56bb4383"
+    }
+  ],
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "useFixedSchedule": false,
+  "fixedSchedule": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-04T16:54:25.013Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698991f4a772c3851ab53767"
+  },
+  "name": "MK",
+  "employeeId": "MK",
+  "email": "MK@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-09T07:51:16.555Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6989920da772c3851ab5376a"
+  },
+  "name": "RMY",
+  "employeeId": "RMY",
+  "email": "RMY@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-09T07:51:41.712Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6989923da772c3851ab5376d"
+  },
+  "name": "KN",
+  "employeeId": "KN",
+  "email": "KN@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-09T07:52:29.216Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6989927fa772c3851ab53770"
+  },
+  "name": "SC",
+  "employeeId": "SC",
+  "email": "SC@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-09T07:53:35.403Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69899296a772c3851ab53773"
+  },
+  "name": "DM",
+  "employeeId": "DM",
+  "email": "DM@GMAIL.COM",
+  "phone": "",
+  "subjects": [],
+  "allowedDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "allowedPeriods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "freeDays": [],
+  "freePeriods": [],
+  "createdAt": {
+    "$date": "2026-02-09T07:53:58.405Z"
+  },
+  "__v": 0
+}]

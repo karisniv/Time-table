@@ -1,0 +1,45 @@
+[{
+  "_id": {
+    "$oid": "6983097b6be752af56bb434e"
+  },
+  "name": "DS",
+  "code": "DS",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "capacity": 60,
+  "createdAt": {
+    "$date": "2026-02-04T08:55:23.206Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6983097b6be752af56bb434f"
+  },
+  "name": "DC",
+  "code": "DC",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "capacity": 60,
+  "createdAt": {
+    "$date": "2026-02-04T08:55:23.206Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69830ca36be752af56bb4443"
+  },
+  "name": "PL",
+  "code": "PL",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "capacity": 60,
+  "createdAt": {
+    "$date": "2026-02-04T09:08:51.365Z"
+  },
+  "__v": 0
+}]

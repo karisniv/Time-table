@@ -1,0 +1,3420 @@
+[{
+  "_id": {
+    "$oid": "69830cd76be752af56bb4450"
+  },
+  "name": "OTQT",
+  "code": "OTQT",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 4,
+  "faculty": [
+    {
+      "$oid": "698378fe45732895badd4938"
+    },
+    {
+      "$oid": "69830a936be752af56bb4392"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:09:43.575Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830a936be752af56bb4392"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb65cb15f89a447a238b2"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "698378fe45732895badd4938"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb65cb15f89a447a238b3"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "labType": "normal"
+},
+{
+  "_id": {
+    "$oid": "69830cf86be752af56bb446d"
+  },
+  "name": "AIML",
+  "code": "AIML",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": null,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "69830aba6be752af56bb43ab"
+    },
+    {
+      "$oid": "69830b606be752af56bb43f1"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:10:16.232Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830aba6be752af56bb43ab"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea368d7e398435326921c"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b606be752af56bb43f1"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea368d7e398435326921d"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "groupNumber": 1,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "69830d146be752af56bb4478"
+  },
+  "name": "DBMS",
+  "code": "DBMS",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": null,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "69830ac86be752af56bb43b2"
+    },
+    {
+      "$oid": "69830b026be752af56bb43ce"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:10:44.536Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ac86be752af56bb43b2"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea373d7e3984353269286"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b026be752af56bb43ce"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea373d7e3984353269287"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "groupNumber": 2,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "69830d346be752af56bb4483"
+  },
+  "name": "ESIOT",
+  "code": "ESIOT",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": null,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "69830ae46be752af56bb43c0"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:11:16.577Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ae46be752af56bb43c0"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea386d7e398435326935b"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ae46be752af56bb43c0"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea386d7e398435326935c"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "groupNumber": 3,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "69830d4c6be752af56bb448e"
+  },
+  "name": "OS",
+  "code": "OS",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": null,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "69830ad56be752af56bb43b9"
+    },
+    {
+      "$oid": "69830b366be752af56bb43dc"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:11:40.939Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ad56be752af56bb43b9"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea39cd7e3984353269430"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b366be752af56bb43dc"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea39cd7e3984353269431"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "groupNumber": 4,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "69830d666be752af56bb4499"
+  },
+  "name": "DAA",
+  "code": "DAA",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "69830af66be752af56bb43c7"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:12:06.836Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830af66be752af56bb43c7"
+        }
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "698750f76b5d5e43cce7bf01"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830af66be752af56bb43c7"
+        }
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "698750f76b5d5e43cce7bf02"
+      }
+    }
+  ],
+  "useFixedSchedule": false
+},
+{
+  "_id": {
+    "$oid": "69830d916be752af56bb44a4"
+  },
+  "name": "DBMS LAB",
+  "code": "DBMS LAB",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 3,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "69830ac86be752af56bb43b2"
+    },
+    {
+      "$oid": "69830ae46be752af56bb43c0"
+    },
+    {
+      "$oid": "69830b256be752af56bb43d5"
+    },
+    {
+      "$oid": "69830b026be752af56bb43ce"
+    },
+    {
+      "$oid": "69830c176be752af56bb4420"
+    }
+  ],
+  "labFacultyCount": 3,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:12:49.066Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ac86be752af56bb43b2"
+        },
+        {
+          "$oid": "69830b256be752af56bb43d5"
+        },
+        {
+          "$oid": "69830b026be752af56bb43ce"
+        }
+      ],
+      "lab": {
+        "$oid": "69830ca36be752af56bb4443"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea37cd7e39843532692f0"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ae46be752af56bb43c0"
+        },
+        {
+          "$oid": "69830b026be752af56bb43ce"
+        },
+        {
+          "$oid": "69830c176be752af56bb4420"
+        }
+      ],
+      "lab": {
+        "$oid": "69830ca36be752af56bb4443"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea37cd7e39843532692f1"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "allowStartInFirstPeriod": false,
+  "labCategory": "normal",
+  "labType": "three",
+  "lab": {
+    "$oid": "69830ca36be752af56bb4443"
+  },
+  "hasTheoryLabLink": true,
+  "groupNumber": 2,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "69830dbc6be752af56bb44af"
+  },
+  "name": "OS LAB",
+  "code": "OS LAB",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 3,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "69830ad56be752af56bb43b9"
+    },
+    {
+      "$oid": "69830b546be752af56bb43ea"
+    },
+    {
+      "$oid": "69830b426be752af56bb43e3"
+    },
+    {
+      "$oid": "69830b366be752af56bb43dc"
+    }
+  ],
+  "labFacultyCount": 3,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:13:32.008Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ad56be752af56bb43b9"
+        },
+        {
+          "$oid": "69830b426be752af56bb43e3"
+        },
+        {
+          "$oid": "69830b366be752af56bb43dc"
+        }
+      ],
+      "lab": {
+        "$oid": "69830ca36be752af56bb4443"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea3a5d7e398435326949a"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b546be752af56bb43ea"
+        },
+        {
+          "$oid": "69830b426be752af56bb43e3"
+        },
+        {
+          "$oid": "69830b366be752af56bb43dc"
+        }
+      ],
+      "lab": {
+        "$oid": "69830ca36be752af56bb4443"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea3a5d7e398435326949b"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "allowStartInFirstPeriod": false,
+  "labCategory": "normal",
+  "labType": "three",
+  "lab": {
+    "$oid": "69830ca36be752af56bb4443"
+  },
+  "hasTheoryLabLink": true,
+  "groupNumber": 4,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "69830dd96be752af56bb44ba"
+  },
+  "name": "AIML LAB",
+  "code": "AIML LAB",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 2,
+  "weeklyHours": 2,
+  "faculty": [
+    {
+      "$oid": "69830aba6be752af56bb43ab"
+    },
+    {
+      "$oid": "69830b546be752af56bb43ea"
+    },
+    {
+      "$oid": "69830b606be752af56bb43f1"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:14:01.822Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830aba6be752af56bb43ab"
+        },
+        {
+          "$oid": "69830b546be752af56bb43ea"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434f"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea342d7e3984353269147"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830aba6be752af56bb43ab"
+        },
+        {
+          "$oid": "69830b606be752af56bb43f1"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434f"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea342d7e3984353269148"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "allowStartInFirstPeriod": false,
+  "labCategory": "inbuilt",
+  "labType": "inbuilt",
+  "lab": {
+    "$oid": "6983097b6be752af56bb434f"
+  },
+  "hasTheoryLabLink": true,
+  "groupNumber": 1,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "69830dff6be752af56bb44c5"
+  },
+  "name": "ESIOT LAB",
+  "code": "ESIOT LAB",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 2,
+  "weeklyHours": 2,
+  "faculty": [
+    {
+      "$oid": "69830ae46be752af56bb43c0"
+    },
+    {
+      "$oid": "69830b606be752af56bb43f1"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:14:39.743Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ae46be752af56bb43c0"
+        },
+        {
+          "$oid": "69830b606be752af56bb43f1"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434f"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea390d7e39843532693c5"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ae46be752af56bb43c0"
+        },
+        {
+          "$oid": "69830b606be752af56bb43f1"
+        }
+      ],
+      "lab": {
+        "$oid": "69830ca36be752af56bb4443"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea390d7e39843532693c6"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "allowStartInFirstPeriod": false,
+  "labCategory": "inbuilt",
+  "labType": "inbuilt",
+  "lab": {
+    "$oid": "6983097b6be752af56bb434f"
+  },
+  "hasTheoryLabLink": true,
+  "groupNumber": 3,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "69830e3d6be752af56bb44d0"
+  },
+  "name": "ENGL",
+  "code": "ENGL",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 2,
+  "weeklyHours": 2,
+  "faculty": [
+    {
+      "$oid": "69830b9e6be752af56bb43f8"
+    },
+    {
+      "$oid": "6983794b45732895badd494b"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:15:41.816Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b9e6be752af56bb43f8"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cd66c09baa017142d890cb"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "6983794b45732895badd494b"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cd66c09baa017142d890cc"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "labType": "normal",
+  "hasTheoryLabLink": false
+},
+{
+  "_id": {
+    "$oid": "69830e726be752af56bb44dd"
+  },
+  "name": "TUT",
+  "code": "TUT",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "69830aba6be752af56bb43ab"
+    },
+    {
+      "$oid": "69830af66be752af56bb43c7"
+    },
+    {
+      "$oid": "69830b366be752af56bb43dc"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:16:34.147Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830aba6be752af56bb43ab"
+        },
+        {
+          "$oid": "69830af66be752af56bb43c7"
+        }
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "6984cc54a272cdf542aa6afe"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830af66be752af56bb43c7"
+        },
+        {
+          "$oid": "69830b366be752af56bb43dc"
+        }
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "6984cc54a272cdf542aa6aff"
+      }
+    }
+  ],
+  "useFixedSchedule": false
+},
+{
+  "_id": {
+    "$oid": "69830e8b6be752af56bb44e9"
+  },
+  "name": "CP",
+  "code": "CP",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "69830bd66be752af56bb4401"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:16:59.671Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830bd66be752af56bb4401"
+        }
+      ],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 1,
+          "periods": [
+            4
+          ],
+          "_id": {
+            "$oid": "6984ca67a272cdf542aa683f"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "6984ca67a272cdf542aa683e"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830bd66be752af56bb4401"
+        }
+      ],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 1,
+          "periods": [
+            3
+          ],
+          "_id": {
+            "$oid": "6984ca67a272cdf542aa6841"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "6984ca67a272cdf542aa6840"
+      }
+    }
+  ],
+  "useFixedSchedule": false
+},
+{
+  "_id": {
+    "$oid": "69830eb76be752af56bb44f7"
+  },
+  "name": "SDT1",
+  "code": "SDT1",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 2,
+  "weeklyHours": 2,
+  "faculty": [
+    {
+      "$oid": "6983796a45732895badd495c"
+    },
+    {
+      "$oid": "69830ac86be752af56bb43b2"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:17:43.053Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ac86be752af56bb43b2"
+        }
+      ],
+      "lab": {
+        "$oid": "69830ca36be752af56bb4443"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 2,
+          "periods": [
+            1,
+            2
+          ],
+          "_id": {
+            "$oid": "69bbb3cab15f89a447a0410c"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb3cab15f89a447a0410b"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "6983796a45732895badd495c"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434e"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 2,
+          "periods": [
+            1,
+            2
+          ],
+          "_id": {
+            "$oid": "69bbb3cab15f89a447a0410e"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb3cab15f89a447a0410d"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "allowStartInFirstPeriod": true,
+  "labCategory": "normal",
+  "labType": "normal"
+},
+{
+  "_id": {
+    "$oid": "69830ed76be752af56bb4504"
+  },
+  "name": "AT",
+  "code": "AT",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "6983799245732895badd496c"
+    },
+    {
+      "$oid": "69830beb6be752af56bb440b"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:18:15.999Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830beb6be752af56bb440b"
+        }
+      ],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 5,
+          "periods": [
+            6
+          ],
+          "_id": {
+            "$oid": "6984c1d8f2a4d90a4c7768d2"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "6984c1d8f2a4d90a4c7768d1"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "6983799245732895badd496c"
+        }
+      ],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 5,
+          "periods": [
+            3
+          ],
+          "_id": {
+            "$oid": "6984c1d8f2a4d90a4c7768d4"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "6984c1d8f2a4d90a4c7768d3"
+      }
+    }
+  ],
+  "useFixedSchedule": false
+},
+{
+  "_id": {
+    "$oid": "69830eee6be752af56bb4513"
+  },
+  "name": "G",
+  "code": "G",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Games",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "69830ad56be752af56bb43b9"
+    },
+    {
+      "$oid": "698379ac45732895badd497e"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:18:38.387Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ad56be752af56bb43b9"
+        }
+      ],
+      "_id": {
+        "$oid": "6984578bb9a38f2d63e42a04"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "698379ac45732895badd497e"
+        }
+      ],
+      "_id": {
+        "$oid": "6984578bb9a38f2d63e42a05"
+      }
+    }
+  ],
+  "useFixedSchedule": false
+},
+{
+  "_id": {
+    "$oid": "69830f2c6be752af56bb4521"
+  },
+  "name": "EST",
+  "code": "EST",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 2,
+  "weeklyHours": 2,
+  "faculty": [
+    {
+      "$oid": "69830b546be752af56bb43ea"
+    },
+    {
+      "$oid": "69830b026be752af56bb43ce"
+    },
+    {
+      "$oid": "69830c176be752af56bb4420"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:19:40.180Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b546be752af56bb43ea"
+        },
+        {
+          "$oid": "69830c176be752af56bb4420"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cd50b3f760d77fe420af47"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b026be752af56bb43ce"
+        },
+        {
+          "$oid": "69830c176be752af56bb4420"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cd50b3f760d77fe420af48"
+      }
+    }
+  ],
+  "useFixedSchedule": false
+},
+{
+  "_id": {
+    "$oid": "69830f556be752af56bb452f"
+  },
+  "name": "L",
+  "code": "L",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "698379c145732895badd498f"
+    },
+    {
+      "$oid": "69830c016be752af56bb4416"
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-04T09:20:21.058Z"
+  },
+  "__v": 0,
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830c016be752af56bb4416"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbeb33e967f9a9ce704dcb"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "698379c145732895badd498f"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbeb33e967f9a9ce704dcc"
+      }
+    }
+  ],
+  "useFixedSchedule": false,
+  "labType": "normal"
+},
+{
+  "_id": {
+    "$oid": "698985255656d2201203a82a"
+  },
+  "name": "SDT2",
+  "code": "SDT2",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 2,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 2,
+  "weeklyHours": 2,
+  "faculty": [
+    {
+      "$oid": "6983796a45732895badd495c"
+    },
+    {
+      "$oid": "69830ac86be752af56bb43b2"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698309b66be752af56bb437c"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ac86be752af56bb43b2"
+        }
+      ],
+      "lab": {
+        "$oid": "69830ca36be752af56bb4443"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 4,
+          "periods": [
+            1,
+            2
+          ],
+          "_id": {
+            "$oid": "69bbb3e3b15f89a447a04188"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb3e3b15f89a447a04187"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698427209da3fdf83a8ce068"
+      },
+      "faculty": [
+        {
+          "$oid": "6983796a45732895badd495c"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434e"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 4,
+          "periods": [
+            1,
+            2
+          ],
+          "_id": {
+            "$oid": "69bbb3e3b15f89a447a0418a"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb3e3b15f89a447a04189"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T06:56:37.319Z"
+  },
+  "__v": 0,
+  "allowStartInFirstPeriod": true,
+  "labCategory": "normal",
+  "labType": "normal"
+},
+{
+  "_id": {
+    "$oid": "6989931aa772c3851ab5377a"
+  },
+  "name": "OOSE",
+  "code": "OOSE",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": null,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "698379c145732895badd498f"
+    },
+    {
+      "$oid": "69830b546be752af56bb43ea"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "698379c145732895badd498f"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea3c7d7e39843532695d9"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b546be752af56bb43ea"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea3c7d7e39843532695da"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T07:56:10.386Z"
+  },
+  "__v": 0,
+  "groupNumber": 6,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "69899367a772c3851ab537b3"
+  },
+  "name": "MAD",
+  "code": "MAD",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": null,
+  "weeklyHours": 4,
+  "faculty": [
+    {
+      "$oid": "698991f4a772c3851ab53767"
+    },
+    {
+      "$oid": "69830b256be752af56bb43d5"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b256be752af56bb43d5"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea3b3d7e3984353269505"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "698991f4a772c3851ab53767"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea3b3d7e3984353269506"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T07:57:27.549Z"
+  },
+  "__v": 0,
+  "groupNumber": 5,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "69899397a772c3851ab537ee"
+  },
+  "name": "DC",
+  "code": "DC",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "69830b426be752af56bb43e3"
+    },
+    {
+      "$oid": "69830c176be752af56bb4420"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b426be752af56bb43e3"
+        }
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69899397a772c3851ab537ef"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "69830c176be752af56bb4420"
+        }
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69899397a772c3851ab537f0"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T07:58:15.770Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "698993dda772c3851ab5382b"
+  },
+  "name": "PE-3",
+  "code": "PE-3",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": true,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 4,
+  "faculty": [
+    {
+      "$oid": "698991f4a772c3851ab53767"
+    },
+    {
+      "$oid": "69830b606be752af56bb43f1"
+    },
+    {
+      "$oid": "69830b366be752af56bb43dc"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "698991f4a772c3851ab53767"
+        },
+        {
+          "$oid": "69830b606be752af56bb43f1"
+        },
+        {
+          "$oid": "69830b366be752af56bb43dc"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69c7cf1f8e2fa4ab3e7242e3"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "698991f4a772c3851ab53767"
+        },
+        {
+          "$oid": "69830b606be752af56bb43f1"
+        },
+        {
+          "$oid": "69830b366be752af56bb43dc"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69c7cf1f8e2fa4ab3e7242e4"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T07:59:25.384Z"
+  },
+  "__v": 0,
+  "labType": "normal"
+},
+{
+  "_id": {
+    "$oid": "69899410a772c3851ab5386a"
+  },
+  "name": "PE-4",
+  "code": "PE-4",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": true,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 4,
+  "faculty": [
+    {
+      "$oid": "69830b256be752af56bb43d5"
+    },
+    {
+      "$oid": "6989920da772c3851ab5376a"
+    },
+    {
+      "$oid": "69830b026be752af56bb43ce"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b256be752af56bb43d5"
+        },
+        {
+          "$oid": "6989920da772c3851ab5376a"
+        },
+        {
+          "$oid": "69830b026be752af56bb43ce"
+        }
+      ],
+      "isHOD": true,
+      "hodAllowedPeriods": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "6991e0d7da6389bc98bda1a6"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b256be752af56bb43d5"
+        },
+        {
+          "$oid": "6989920da772c3851ab5376a"
+        },
+        {
+          "$oid": "69830b026be752af56bb43ce"
+        }
+      ],
+      "isHOD": true,
+      "hodAllowedPeriods": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "6991e0d7da6389bc98bda1a7"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:00:16.335Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6989944fa772c3851ab538ab"
+  },
+  "name": "OE-2",
+  "code": "OE-2",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 4,
+  "faculty": [
+    {
+      "$oid": "6983796a45732895badd495c"
+    },
+    {
+      "$oid": "69830ad56be752af56bb43b9"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ad56be752af56bb43b9"
+        }
+      ],
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69907da95769fff0dc9b60d6"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "6983796a45732895badd495c"
+        }
+      ],
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69907da95769fff0dc9b60d7"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:01:19.804Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69899582a772c3851ab538ee"
+  },
+  "name": "H3/SD",
+  "code": "H3/SD",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": true,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "69830ad56be752af56bb43b9"
+    },
+    {
+      "$oid": "6989920da772c3851ab5376a"
+    },
+    {
+      "$oid": "6989927fa772c3851ab53770"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ad56be752af56bb43b9"
+        },
+        {
+          "$oid": "6989920da772c3851ab5376a"
+        }
+      ],
+      "lab": null,
+      "isHOD": true,
+      "hodAllowedPeriods": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb554b15f89a447a04638"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "6989920da772c3851ab5376a"
+        },
+        {
+          "$oid": "6989927fa772c3851ab53770"
+        }
+      ],
+      "lab": null,
+      "isHOD": true,
+      "hodAllowedPeriods": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb554b15f89a447a04639"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:06:26.579Z"
+  },
+  "__v": 0,
+  "allowStartInFirstPeriod": true,
+  "labCategory": "normal",
+  "labNotAllowedDays": [],
+  "labType": "normal"
+},
+{
+  "_id": {
+    "$oid": "698995bba772c3851ab53933"
+  },
+  "name": "H4/SD",
+  "code": "H4/SD",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": true,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "69830ac86be752af56bb43b2"
+    },
+    {
+      "$oid": "69830aba6be752af56bb43ab"
+    },
+    {
+      "$oid": "69830c176be752af56bb4420"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ac86be752af56bb43b2"
+        },
+        {
+          "$oid": "69830c176be752af56bb4420"
+        }
+      ],
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69949889192bdeaa50eed31b"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ac86be752af56bb43b2"
+        },
+        {
+          "$oid": "69830aba6be752af56bb43ab"
+        }
+      ],
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69949889192bdeaa50eed31c"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:07:23.078Z"
+  },
+  "__v": 0,
+  "allowStartInFirstPeriod": true,
+  "labCategory": "normal",
+  "labType": "normal"
+},
+{
+  "_id": {
+    "$oid": "69899627a772c3851ab5397a"
+  },
+  "name": "MAD LAB",
+  "code": "MAD LAB",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 3,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "698991f4a772c3851ab53767"
+    },
+    {
+      "$oid": "69830b256be752af56bb43d5"
+    },
+    {
+      "$oid": "69830b026be752af56bb43ce"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b256be752af56bb43d5"
+        },
+        {
+          "$oid": "69830b026be752af56bb43ce"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434e"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea3bdd7e398435326956f"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "698991f4a772c3851ab53767"
+        },
+        {
+          "$oid": "69830b256be752af56bb43d5"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434e"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea3bdd7e3984353269570"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:09:11.901Z"
+  },
+  "__v": 0,
+  "allowStartInFirstPeriod": false,
+  "labCategory": "normal",
+  "labType": "three",
+  "hasTheoryLabLink": true,
+  "groupNumber": 5,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "698996b7a772c3851ab539c3"
+  },
+  "name": "MP",
+  "code": "MP",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 3,
+  "weeklyHours": 3,
+  "faculty": [
+    {
+      "$oid": "698379c145732895badd498f"
+    },
+    {
+      "$oid": "698991f4a772c3851ab53767"
+    },
+    {
+      "$oid": "69830ae46be752af56bb43c0"
+    },
+    {
+      "$oid": "69830c016be752af56bb4416"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "698379c145732895badd498f"
+        },
+        {
+          "$oid": "69830c016be752af56bb4416"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434e"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb435b15f89a447a042f8"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "698991f4a772c3851ab53767"
+        },
+        {
+          "$oid": "69830ae46be752af56bb43c0"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434f"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb435b15f89a447a042f9"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:11:35.625Z"
+  },
+  "__v": 0,
+  "allowStartInFirstPeriod": false,
+  "labCategory": "normal",
+  "labType": "three"
+},
+{
+  "_id": {
+    "$oid": "69899717a772c3851ab53a0e"
+  },
+  "name": "CSL",
+  "code": "CSL",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 2,
+  "weeklyHours": 2,
+  "faculty": [
+    {
+      "$oid": "69899296a772c3851ab53773"
+    },
+    {
+      "$oid": "69830b9e6be752af56bb43f8"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b9e6be752af56bb43f8"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb541b15f89a447a045ca"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "69899296a772c3851ab53773"
+        }
+      ],
+      "lab": null,
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb541b15f89a447a045cb"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:13:11.133Z"
+  },
+  "__v": 0,
+  "labType": "normal"
+},
+{
+  "_id": {
+    "$oid": "6989975ba772c3851ab53a5f"
+  },
+  "name": "OOSE LAB",
+  "code": "OOSE LAB",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 2,
+  "weeklyHours": 2,
+  "faculty": [
+    {
+      "$oid": "698379c145732895badd498f"
+    },
+    {
+      "$oid": "69830b546be752af56bb43ea"
+    },
+    {
+      "$oid": "69830c176be752af56bb4420"
+    },
+    {
+      "$oid": "69830c016be752af56bb4416"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "698379c145732895badd498f"
+        },
+        {
+          "$oid": "69830c176be752af56bb4420"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434e"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea3d1d7e3984353269643"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b546be752af56bb43ea"
+        },
+        {
+          "$oid": "69830c016be752af56bb4416"
+        }
+      ],
+      "lab": {
+        "$oid": "69830ca36be752af56bb4443"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69cea3d1d7e3984353269644"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:14:19.992Z"
+  },
+  "__v": 0,
+  "allowStartInFirstPeriod": false,
+  "labCategory": "inbuilt",
+  "labType": "inbuilt",
+  "hasTheoryLabLink": true,
+  "groupNumber": 6,
+  "hasGroup": true
+},
+{
+  "_id": {
+    "$oid": "698997dba772c3851ab53b02"
+  },
+  "name": "JP",
+  "code": "JP",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "6989923da772c3851ab5376d"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "6989923da772c3851ab5376d"
+        }
+      ],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 3,
+          "periods": [
+            4
+          ],
+          "_id": {
+            "$oid": "698997fea772c3851ab53b5a"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "698997fea772c3851ab53b59"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "6989923da772c3851ab5376d"
+        }
+      ],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 4,
+          "periods": [
+            1
+          ],
+          "_id": {
+            "$oid": "698997fea772c3851ab53b5c"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "698997fea772c3851ab53b5b"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:16:27.024Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6989985ca772c3851ab53bb3"
+  },
+  "name": "JP LAB",
+  "code": "JP LAB",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 2,
+  "weeklyHours": 2,
+  "faculty": [
+    {
+      "$oid": "6989923da772c3851ab5376d"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "6989923da772c3851ab5376d"
+        }
+      ],
+      "lab": {
+        "$oid": "69830ca36be752af56bb4443"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 1,
+          "periods": [
+            3,
+            4
+          ],
+          "_id": {
+            "$oid": "69bbb457b15f89a447a04371"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb457b15f89a447a04370"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "6989923da772c3851ab5376d"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434e"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 2,
+          "periods": [
+            3,
+            4
+          ],
+          "_id": {
+            "$oid": "69bbb457b15f89a447a04373"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb457b15f89a447a04372"
+      }
+    }
+  ],
+  "labFacultyCount": 1,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:18:36.374Z"
+  },
+  "__v": 0,
+  "allowStartInFirstPeriod": false,
+  "labCategory": "normal",
+  "labType": "normal",
+  "lab": {
+    "$oid": "69830ca36be752af56bb4443"
+  }
+},
+{
+  "_id": {
+    "$oid": "698998c1a772c3851ab53c0e"
+  },
+  "name": "AT",
+  "code": "AT",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "6983799245732895badd496c"
+    },
+    {
+      "$oid": "69830beb6be752af56bb440b"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830beb6be752af56bb440b"
+        }
+      ],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 5,
+          "periods": [
+            5
+          ],
+          "_id": {
+            "$oid": "698998c1a772c3851ab53c10"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "698998c1a772c3851ab53c0f"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "6983799245732895badd496c"
+        }
+      ],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 5,
+          "periods": [
+            2
+          ],
+          "_id": {
+            "$oid": "698998c1a772c3851ab53c12"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "698998c1a772c3851ab53c11"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:20:17.424Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69899938a772c3851ab53c6d"
+  },
+  "name": "SST",
+  "code": "SST",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "69830b026be752af56bb43ce"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b026be752af56bb43ce"
+        }
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69899938a772c3851ab53c6e"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b026be752af56bb43ce"
+        }
+      ],
+      "useFixedSchedule": false,
+      "fixedSchedule": [],
+      "allowedDays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69899938a772c3851ab53c6f"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:22:16.991Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6989996fa772c3851ab53ccc"
+  },
+  "name": "SDT",
+  "code": "SDT",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Lab",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": true,
+  "continuousHours": 2,
+  "weeklyHours": 2,
+  "faculty": [
+    {
+      "$oid": "6983796a45732895badd495c"
+    },
+    {
+      "$oid": "69830ac86be752af56bb43b2"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830ac86be752af56bb43b2"
+        }
+      ],
+      "lab": {
+        "$oid": "69830ca36be752af56bb4443"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 1,
+          "periods": [
+            5,
+            6
+          ],
+          "_id": {
+            "$oid": "69bbb4d9b15f89a447a044df"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb4d9b15f89a447a044de"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "6983796a45732895badd495c"
+        }
+      ],
+      "lab": {
+        "$oid": "6983097b6be752af56bb434e"
+      },
+      "isHOD": false,
+      "hodAllowedPeriods": [],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 1,
+          "periods": [
+            5,
+            6
+          ],
+          "_id": {
+            "$oid": "69bbb4d9b15f89a447a044e1"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "69bbb4d9b15f89a447a044e0"
+      }
+    }
+  ],
+  "labFacultyCount": 1,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:23:11.799Z"
+  },
+  "__v": 0,
+  "allowStartInFirstPeriod": true,
+  "labCategory": "normal",
+  "labType": "normal"
+},
+{
+  "_id": {
+    "$oid": "698999aba772c3851ab53d2d"
+  },
+  "name": "COUN",
+  "code": "COUN",
+  "department": {
+    "$oid": "698426e99da3fdf83a8ce063"
+  },
+  "year": 3,
+  "subjectType": "Theory",
+  "isProfessionalElective": false,
+  "requiresContinuousPeriod": false,
+  "continuousHours": 2,
+  "weeklyHours": 1,
+  "faculty": [
+    {
+      "$oid": "69830b426be752af56bb43e3"
+    },
+    {
+      "$oid": "69830c176be752af56bb4420"
+    }
+  ],
+  "sectionFacultyAllocation": [
+    {
+      "section": {
+        "$oid": "698991bda772c3851ab5375e"
+      },
+      "faculty": [
+        {
+          "$oid": "69830b426be752af56bb43e3"
+        }
+      ],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 6,
+          "periods": [
+            7
+          ],
+          "_id": {
+            "$oid": "698999e0a772c3851ab53d91"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "698999e0a772c3851ab53d90"
+      }
+    },
+    {
+      "section": {
+        "$oid": "698991aba772c3851ab53759"
+      },
+      "faculty": [
+        {
+          "$oid": "69830c176be752af56bb4420"
+        }
+      ],
+      "useFixedSchedule": true,
+      "fixedSchedule": [
+        {
+          "day": 6,
+          "periods": [
+            7
+          ],
+          "_id": {
+            "$oid": "698999e0a772c3851ab53d93"
+          }
+        }
+      ],
+      "allowedDays": [],
+      "freeDays": [],
+      "_id": {
+        "$oid": "698999e0a772c3851ab53d92"
+      }
+    }
+  ],
+  "labFacultyCount": 2,
+  "facultySectionMapping": [],
+  "createdAt": {
+    "$date": "2026-02-09T08:24:11.442Z"
+  },
+  "__v": 0
+}]
